@@ -1,4 +1,5 @@
 # Getting Started
+To start running GymPals locally, here are the steps to follow. At the bottom, you will see the link to our deployed site. 
 
 ## Build and Development
 To run GymPals locally, you will need to clone the [repository](https://github.com/isabellegoralsky/cs130-project) to your local machine. To do so, go to the directory you would like to place it in and run this command:
