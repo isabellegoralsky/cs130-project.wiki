@@ -6,3 +6,4 @@ To run GymPals locally, you will need to clone the [repository](https://github.c
 git clone https://github.com/isabellegoralsky/cs130-project.git
 ```
 
+After
