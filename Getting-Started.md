@@ -7,4 +7,17 @@ To run GymPals locally, you will need to clone the [repository](https://github.c
 git clone https://github.com/isabellegoralsky/cs130-project.git
 ```
 
-After
+> Note: You must have npm installed to move on. 
+You must install all the packages needed to run our app. First, guide to the client directory and install dependencies. You can do so by running these commands:
+
+``` 
+cd client
+npm install
+``` 
+
+Then guide to the server directory and install dependencies. You can do so by running these commands: 
+
+``` 
+cd server
+npm install
+``` 
