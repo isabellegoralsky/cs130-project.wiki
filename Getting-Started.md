@@ -22,3 +22,8 @@ Then guide to the server directory and install dependencies. You can do so by ru
 cd server
 npm install
 ``` 
+
+After doing these steps, you must start the server in both of these directories by guiding to both server and client directories and running this command: 
+``` 
+npm start
+``` 
