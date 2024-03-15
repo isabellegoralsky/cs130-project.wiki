@@ -9,6 +9,12 @@ git clone https://github.com/isabellegoralsky/cs130-project.git
 
 > Note: You must have npm installed to move on. 
 
+Guide to the server directory and add a .env file. This file should look something like this: 
+``` 
+DBConnect = [MongoDB database]
+TokenSecret = [Secret for token encryption and decryption]
+``` 
+
 You must install all the packages needed to run our app. First, guide to the client directory and install dependencies. You can do so by running these commands:
 
 ``` 
@@ -23,7 +29,7 @@ cd server
 npm install
 ``` 
 
-After doing these steps, you must start the server in both of these directories by guiding to both server and client directories and running this command: 
+You must start the server in both of these directories by guiding to both server and client directories and running this command: 
 ``` 
 npm start
 ``` 
