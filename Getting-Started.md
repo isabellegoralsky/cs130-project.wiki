@@ -33,3 +33,6 @@ You must start the server in both of these directories by guiding to both server
 ``` 
 npm start
 ``` 
+
+After completing all these steps, you should be running locally. 
+For the deployed website, please go here: [GymPals link](http://codede-appli-fvdybbpwqa6p-642374602.us-east-1.elb.amazonaws.com:8080/)
