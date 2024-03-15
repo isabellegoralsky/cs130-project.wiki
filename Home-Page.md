@@ -16,7 +16,7 @@ them.
 themselves.
 
 ## Wiki Overview
-In our wiki, we will be going over the different actions you can perform on our application. If you have any quuestions while using our application, you can find them here. Here are the pages that we have in our wiki: 
+In our wiki, we will be going over how to get started with our application and the different actions you can perform on our application. If you have any questions while using our application, you can find them here. Here are the pages that we have in our wiki: 
 1. User Register/Login
 2. Profile Page 
 3. Pinned Workouts
