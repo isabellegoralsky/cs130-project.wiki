@@ -16,6 +16,17 @@ Here is the register page. For this page, a user will make an account by inputin
 Here is the login page. For this page, a user will login to their account by inputing their email and password. Once you press the Sign In button, you will be signed in and redirected to your profile page. 
 
 
+## 2. Profile Page 
+smdl;amd;
+
+## 3. Pinned Workouts
+## 4. Personal Records
+## 5. Following
+## 6. Feed
+## 7. Teams
+## 8. Goals
+
+
 
 
  
