@@ -19,13 +19,5 @@ them.
 themselves.
 
 ## Wiki Overview
-In our wiki, we will be going over how to get started with our application and the different actions you can perform on our application. If you have any questions while using our application, you can find them here. Here are the pages that we have in our wiki: 
-1. User Register/Login
-2. Profile Page 
-3. Pinned Workouts
-4. Personal Records
-5. Following
-6. Feed
-7. Teams
-8. Goals
-
+Getting Started 
+User Manual
