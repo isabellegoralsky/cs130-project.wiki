@@ -48,19 +48,35 @@ When the user click on the following tab, they will see a list of users they fol
 
 This pop up will appear, where the user must enter the person they want to follow's email. 
 
-
-
 ## 3. Feed
+Here is an example of the feed page: 
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/posts.png)
+
+On this page, the user will see posts from the users that they follow as well as their own posts. To add a post, the user will click on the create a post button. 
 
 ### A. Add Post
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/addpost.png)
 
+Once the create a post button is clicked, this will pop up. The user will need to input the post title, description, and the exercises they did with the corresponding sets, reps, and weight. To post, the user will click on Save Post. When a user uploads a post, if an exercise's weight exceeds the PR of that user, the exercise's PR will be updated with the weight. This will also update the goals and team goals, which we will talk about later in the manual. 
+
 ## 4. Teams
+Here is an example of the teams page: 
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/teampage.png)
+
+This is what the user sees when in a team. To create a team and join a team, there are buttons at the bottom of the page. When one button is clicked, one of these pop ups will appear based off which button was clicked: 
+
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/createteam.png)
+
+This is the pop up that will appear when the user clicks the create team button. This will ask the user to input the team name, then the user will click the Create Team button to finish creating the team. 
+
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/jointeam.png)
+
+This is the pop up that will appear when the user clicks the join team button. This will ask the user to input the team name of the team they are trying to join. Once the Join Team button is clicked, the user will be placed into that team. 
+
+On the teams page, you will see which team page you are on. When you click on the team name, this will appear: 
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/switchteams.png)
+
+This drop down window lists all the teams the user is a part of. The user will click on whichever team page they want to view, and they will be redirected to the corresponding page. 
 
 ### A. Updates
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/announcement.png)
