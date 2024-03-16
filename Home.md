@@ -9,9 +9,12 @@ difficult to achieve for beginners and those that struggle with consistency. To 
 need for motivation and accountability in individuals seeking to maintain an active lifestyle, we
 propose the development of a fitness-oriented web application. This application will aim to help
 users achieve their fitness goals by addressing the following issues:
+
 (1) People may struggle with maintaining motivation to consistently work out.
+
 (2) People struggle to visualize their fitness goals and the progress they have made toward
 them.
+
 (3) People may feel bored of their routines, or unsure of how to build a routine for
 themselves.
 
