@@ -10,8 +10,7 @@ need for motivation and accountability in individuals seeking to maintain an act
 propose the development of a fitness-oriented web application. This application will aim to help
 users achieve their fitness goals by addressing the following issues:
 
-(1) People may struggle with maintaining motivation to consistently work out.
-
+(1) People may struggle with maintaining motivation to consistently work out. \n
 (2) People struggle to visualize their fitness goals and the progress they have made toward
 them.
 
