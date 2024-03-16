@@ -20,4 +20,5 @@ themselves.
 
 ## Wiki Overview
 [Getting Started](https://github.com/isabellegoralsky/cs130-project/wiki/Getting-Started) 
+
 [User Manual](https://github.com/isabellegoralsky/cs130-project/wiki/User-Manual)
