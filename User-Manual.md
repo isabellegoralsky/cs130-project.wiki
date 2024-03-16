@@ -15,9 +15,11 @@ Here is the register page. For this page, a user will make an account by inputin
 
 Here is the login page. For this page, a user will login to their account by inputing their email and password. Once you press the Sign In button, you will be signed in and redirected to your profile page. 
 
-
 ## 2. Profile Page 
-smdl;amd;
+Here is an example of your profile page: 
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/profile.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/profilepicture.png)
+
 
 ## 3. Pinned Workouts
 ## 4. Personal Records
