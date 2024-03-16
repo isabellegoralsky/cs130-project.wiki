@@ -17,17 +17,30 @@ Here is the login page. For this page, a user will login to their account by inp
 
 ## 2. Profile Page 
 Here is an example of your profile page: 
+Profile page:
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/profile.png)
+Profile picture: 
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/profilepicture.png)
+Edit profile picture:
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/template.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/addtemplate.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/personalrecords.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/following.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/follow.png)
 
-
-## 3. Pinned Workouts
-## 4. Personal Records
-## 5. Following
-## 6. Feed
-## 7. Teams
-## 8. Goals
-
+## 2. Feed
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/posts.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/addpost.png)
+## 3. Teams
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/teampage.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/createteam.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/jointeam.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/switchteams.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/announcement.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/addteamgoal.png)
+## 4. Goals
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/goals.png)
+![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/addgoal.png)
 
 
 
