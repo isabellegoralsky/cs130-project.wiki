@@ -76,19 +76,38 @@ This is the pop up that will appear when the user clicks the join team button. T
 On the teams page, you will see which team page you are on. When you click on the team name, this will appear: 
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/switchteams.png)
 
-This drop down window lists all the teams the user is a part of. The user will click on whichever team page they want to view, and they will be redirected to the corresponding page. 
+This drop down window lists all the teams the user is a part of. The user will click on whichever team page they want to view, and they will be redirected to the corresponding team page. 
 
 ### A. Updates
+
+On the team page, a user can see the updates. These are posts users make to notify the team of any information. To add a team update, click the orange plus button on the left side of the Updates. 
+
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/announcement.png)
 
+This will pop up when pressed, which takes a title and the description of the update the user wants to make. When the Post Update button is clicked, the user will have posted the update.  
+
+
 ### B. Team Goals
+
+The team can also have team goals. These are Consistency goals for the team. When a user makes a post, these will be auto updated with the information that is relevant to the team goal. When a user wants to add a team goal, they press the orange plus button on the left side of Team Goals. 
+
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/addteamgoal.png)
 
-## 5. Goals
+This will pop up when pressed, which takes the goal title, goal description, the target for the goal, the exercise, exercise type, and the unit they want to set as their goal.   
+
+## 5. Individual Goals
+
+Here is an example of the individual goals page: 
+
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/goals.png)
+
+On this page, the user can see all the goals that they have set for themselves. They can have PR goals and Consistency goals. 
+
 ### A. Add Goal
+
+To add a goal, the user will press the add goal button.
 ![](https://github.com/isabellegoralsky/cs130-project/blob/main/img/addgoal.png)
 
 
 
- 
+When pressed, this pop up is shown. This form takes the goal title, goal description, the target for the goal, and the exercise with the corresponding type and units that the goal will be measured in. 
